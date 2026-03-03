@@ -1,0 +1,11 @@
+# VS / IDE junk
+.vs/
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
